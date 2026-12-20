@@ -329,22 +329,22 @@
 
       <section class="stats" aria-label="Resumen">
         <div class="stat"><b>40</b><span>eventos en total</span></div>
-        <div class="stat s-free"><b>9</b><span>gratuitas</span></div>
+        <div class="stat s-free"><b>10</b><span>gratuitas</span></div>
         <div class="stat s-paid"><b>13</b><span>de pago</span></div>
-        <div class="stat s-unknown"><b>18</b><span>precio sin confirmar</span></div>
+        <div class="stat s-unknown"><b>17</b><span>precio sin confirmar</span></div>
       </section>
 
       <p class="note">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg>
-        <span>Información comprobada el <strong>19 de diciembre de 2026</strong>. Los aforos y precios pueden cambiar: confirma en la fuente antes de ir.</span>
+        <span>Información comprobada el <strong>20 de diciembre de 2026</strong>. Los aforos y precios pueden cambiar: confirma en la fuente antes de ir.</span>
       </p>
 
       <div class="filters">
         <div class="filter-row" role="group" aria-label="Filtrar por precio">
           <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Todas<small>40</small></button>
-          <button type="button" class="filter-btn" data-filter="free" aria-pressed="false">Gratuitas<small>9</small></button>
+          <button type="button" class="filter-btn" data-filter="free" aria-pressed="false">Gratuitas<small>10</small></button>
           <button type="button" class="filter-btn" data-filter="paid" aria-pressed="false">De pago<small>13</small></button>
-          <button type="button" class="filter-btn" data-filter="unknown" aria-pressed="false">Precio sin confirmar<small>18</small></button>
+          <button type="button" class="filter-btn" data-filter="unknown" aria-pressed="false">Precio sin confirmar<small>17</small></button>
         </div>
         <p class="showing" id="showing" aria-live="polite">Mostrando las 40 zambombas, por fecha.</p>
       </div>
@@ -926,7 +926,7 @@
           </div>
         </article>
 
-        <article class="event" data-cat="unknown">
+        <article class="event" data-cat="free">
           <div class="datebox">
             <span class="dow">Miércoles</span>
             <span class="day">23</span>
@@ -937,10 +937,10 @@
             <h2>Zambomba Navideña de la Asociación Suena Flamenco</h2>
             <p class="place">Plaza de la Concordia · Loranca</p>
             <p class="addr">Loranca · Fuenlabrada</p>
-            <p class="desc">Cante y baile flamenco, exhibiciones de baile y mercadillo temático. La fuente no indica el coste.</p>
+            <p class="desc">Cante y baile flamenco, exhibiciones de baile y mercadillo temático. Actividad gratuita.</p>
             <div class="meta-row">
-              <span class="price unknown">Coste no consta</span>
-              <a class="source" href="https://www.verquehacer.com/fuenlabrada/navidad-loranca-nuevo-versalles-fuenlabrada/" target="_blank" rel="noopener">Fuente: VerQuéHacer <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+              <span class="price free">Gratuita</span>
+              <a class="source" href="https://www.pequeplanmadrid.es/actividad-infantil/programa-de-navidad-de-fuenlabrada-2026-pista-de-patinaje-gratuita-mercado-navideno-espectaculos-infantiles-reyes-magos-y-mucho-mas-35629" target="_blank" rel="noopener">Fuente: Pequeplan Madrid <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
             </div>
           </div>
         </article>
@@ -1120,7 +1120,7 @@
       </main>
 
       <footer>
-        <p><strong>Nota:</strong> información comprobada el 19 de diciembre de 2026. Confirma horario, precio y disponibilidad en la fuente de cada evento antes de ir, porque pueden cambiar o agotarse.</p>
+        <p><strong>Nota:</strong> información comprobada el 20 de diciembre de 2026. Confirma horario, precio y disponibilidad en la fuente de cada evento antes de ir, porque pueden cambiar o agotarse.</p>
         <p>Zambombas navideñas en la Comunidad de Madrid · 16 de diciembre de 2026 – 2 de enero de 2027.</p>
       </footer>
     </div>
@@ -1132,9 +1132,9 @@
         var showing = document.getElementById("showing");
         var labels = {
           all: "Mostrando las 40 zambombas, por fecha.",
-          free: "Mostrando las 9 gratuitas, por fecha.",
+          free: "Mostrando las 10 gratuitas, por fecha.",
           paid: "Mostrando las 13 de pago, por fecha.",
-          unknown: "Mostrando las 18 con precio sin confirmar, por fecha."
+          unknown: "Mostrando las 17 con precio sin confirmar, por fecha."
         };
         buttons.forEach(function (btn) {
           btn.addEventListener("click", function () {
